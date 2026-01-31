@@ -1,0 +1,60 @@
+/* Base styles and transition */
+body {
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+h1 {
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    transition: transform 0.3s ease;
+}
+
+button:focus {
+    outline: none;
+}
+
+img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+
+/* Light Mode */
+:root {
+    --background-color: #fff;
+    --text-color: #333;
+    --button-color: #007bff;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    --background-color: #333;
+    --text-color: #fff;
+    --button-color: #ffcc00;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+button {
+    color: var(--button-color);
+}
+
+button:hover img {
+    transform: scale(1.1);
+}
